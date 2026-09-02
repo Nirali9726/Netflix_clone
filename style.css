@@ -161,7 +161,7 @@ html, body {
   left: 4%;
   z-index: 2;
   max-width: 500px;
-  color: white;
+  color: rgb(141, 42, 42);
 }
 
 .genre {
